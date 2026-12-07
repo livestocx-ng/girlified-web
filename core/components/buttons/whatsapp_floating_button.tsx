@@ -71,16 +71,17 @@ function gradientSuggestsDark(backgroundImage: string): boolean {
   if (!backgroundImage || backgroundImage === 'none') return false;
   if (!/gradient\(/i.test(backgroundImage)) return false;
 
-  const matches = backgroundImage.matchAll(RGB_IN_GRADIENT);
-
   let darkWeight = 0;
   let lightWeight = 0;
 
-  for (const match of matches) {
+  RGB_IN_GRADIENT.lastIndex = 0;
+  let match: RegExpExecArray | null = RGB_IN_GRADIENT.exec(backgroundImage);
+  while (match) {
     const a = parseAlpha(match[4]);
     const lum = luminance(Number(match[1]), Number(match[2]), Number(match[3]));
     if (lum < DARK_LUMINANCE) darkWeight += a;
     else lightWeight += a;
+    match = RGB_IN_GRADIENT.exec(backgroundImage);
   }
 
   return darkWeight >= 0.4 && darkWeight >= lightWeight;
@@ -158,8 +159,8 @@ function sampleImageIsDark(img: HTMLImageElement, clientX: number, clientY: numb
     const ctx = canvas.getContext('2d', { willReadFrequently: true });
     if (!ctx) return null;
     ctx.drawImage(img, sx, sy, 1, 1, 0, 0, 1, 1);
-    const [r, g, b] = ctx.getImageData(0, 0, 1, 1).data;
-    return luminance(r, g, b) < DARK_LUMINANCE;
+    const pixel = ctx.getImageData(0, 0, 1, 1).data;
+    return luminance(pixel[0], pixel[1], pixel[2]) < DARK_LUMINANCE;
   } catch {
     // Cross-origin / tainted canvas — treat large photos as dark for readability
     return rect.width * rect.height > window.innerWidth * window.innerHeight * 0.25;
