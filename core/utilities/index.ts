@@ -50,6 +50,15 @@ export const researchPapers = [
 
 export const blogPosts = [
   {
+    slug: 'girlified-celebrates-global-citizen-waislitz-award',
+    title:
+      'Girlified Celebrates Global Citizen Waislitz Award with Menstrual Health Outreach in Vom, Plateau State',
+    excerpt:
+      'Partnering with Naza Agape Foundation, we reached 247 young women and girls in Vom with menstrual health education and Girlified pad distribution.',
+    category: 'Impact',
+    readTime: '5 min read',
+  },
+  {
     slug: 'global-citizen-waislitz-peoples-choice-2026',
     title: 'Girlified Wins Global Citizen Waislitz People’s Choice Award 2026',
     excerpt:

@@ -171,7 +171,7 @@ export function Footer() {
                   support@girlified.co
                 </Anchor>
                 <Text size="sm" c="gray.5">
-                  ·
+                  |
                 </Text>
                 <Anchor
                   href="tel:+2348118178799"

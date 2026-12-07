@@ -63,9 +63,9 @@ export const BodyImage = ({
     {caption ? (
       <Text
         component="figcaption"
-        size="sm"
+        size="xs"
         mt="sm"
-        style={{ lineHeight: 1.5, color: 'rgba(85, 85, 85, 0.85)' }}
+        style={{ lineHeight: 1.5, fontStyle: 'italic', color: 'rgba(85, 85, 85, 0.85)' }}
       >
         {caption}
       </Text>

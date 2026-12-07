@@ -26,6 +26,10 @@ const INK = '#0C090B';
 const MUTED = 'rgba(12, 9, 11, 0.68)';
 
 const postCovers: Record<string, { src: string; alt: string }> = {
+  'girlified-celebrates-global-citizen-waislitz-award': {
+    src: '/images/blog/girlified-x-global-citizen/hero.jpg',
+    alt: 'Girlified Global Citizen Waislitz Award menstrual health outreach in Vom, Plateau State',
+  },
   'global-citizen-waislitz-peoples-choice-2026': {
     src: '/images/blog/waislitz-2026/global-citizen-winners.png',
     alt: '2026 Global Citizen Waislitz Awards winners including Oghenekevwe William Emadago of Girlified',
