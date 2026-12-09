@@ -34,7 +34,7 @@ const MUTED = 'rgba(12, 9, 11, 0.68)';
 const WHATSAPP_GREEN = '#25D366';
 
 const WHATSAPP_BNPL_URL =
-  'https://api.whatsapp.com/send?phone=+2348050591941&text=' +
+  'https://api.whatsapp.com/send?phone=+2347026666764&text=' +
   encodeURIComponent(
     "Hi Girlified, I'd like to get started with Buy Now, Pay Later for sanitary pads."
   );
