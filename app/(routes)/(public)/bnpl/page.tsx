@@ -157,7 +157,7 @@ const BnplPage = () => {
 
                   <Text size="lg" c="rgba(255,255,255,0.82)" maw={580} style={{ lineHeight: 1.55 }}>
                     Affordable access to essential menstrual products through Buy-Now-Pay-Later,
-                    powered by a last-mile community distribution network.
+                    powered by AI and a last-mile community distribution network.
                   </Text>
 
                   <Text
