@@ -336,7 +336,7 @@ const Hero = () => {
                           margin: '8px 0',
                         }}
                       >
-                        <CountUp end={81000} duration={3.5} separator="," />+
+                        <CountUp end={82500} duration={3.8} separator="," />+
                       </Title>
                     </motion.div>
                     <motion.div variants={statsItemVariants}>
