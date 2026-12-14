@@ -159,6 +159,44 @@ const BnplPage = () => {
                 transition={{ duration: 0.65 }}
               >
                 <Stack gap="md" maw={720} ta="left">
+                <Box visibleFrom="md">
+                    <motion.div
+                      initial={{ opacity: 0, y: 28, scale: 0.96 }}
+                      animate={{ opacity: 1, y: 0, scale: 1 }}
+                      transition={{ duration: 0.7, delay: 0.2, ease: 'easeOut' }}
+                    >
+                      <motion.div
+                        animate={{ y: [0, -8, 0] }}
+                        transition={{
+                          duration: 3.6,
+                          repeat: Infinity,
+                          ease: 'easeInOut',
+                          delay: 0.9,
+                        }}
+                      >
+                        <Box
+                          style={{
+                            position: 'relative',
+                            width: 'clamp(90px, 18vw, 130px)',
+                            aspectRatio: '1024 / 1536',
+                            filter: 'drop-shadow(0 18px 28px rgba(0, 0, 0, 0.4))',
+                            transform: 'rotate(1deg)',
+                            transformOrigin: 'center bottom',
+                          }}
+                        >
+                          <Image
+                            src="/images/bnpl/bnpl-phone-mockup1.png"
+                            alt="Feature phone showing Girlified USSD code *347*488#"
+                            fill
+                            priority
+                            sizes="130px"
+                            style={{ objectFit: 'contain' }}
+                          />
+                        </Box>
+                      </motion.div>
+                    </motion.div>
+                  </Box>
+
                   <Title
                     order={1}
                     style={{
@@ -233,26 +271,7 @@ const BnplPage = () => {
                 transition={{ duration: 0.7, delay: 0.12 }}
               >
                 <Stack gap="lg" align="center">
-                  <Box
-                    visibleFrom="md"
-                    style={{
-                      position: 'relative',
-                      width: 'clamp(110px, 26vw, 180px)',
-                      aspectRatio: '1024 / 1536',
-                      filter: 'drop-shadow(0 22px 36px rgba(0, 0, 0, 0.42))',
-                      transform: 'translateY(8px) rotate(1deg)',
-                      transformOrigin: 'center bottom',
-                    }}
-                  >
-                    <Image
-                      src="/images/bnpl/bnpl-phone-mockup1.png"
-                      alt="Feature phone showing Girlified USSD code *347*488#"
-                      fill
-                      priority
-                      sizes="180px"
-                      style={{ objectFit: 'contain' }}
-                    />
-                  </Box>
+                  
 
                   <Box style={{ width: '100%' }}>
                     <LocationSearch />
