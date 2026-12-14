@@ -109,14 +109,32 @@ const BnplPage = () => {
         }}
       >
         <Box style={{ position: 'absolute', inset: 0, overflow: 'hidden', zIndex: 0 }}>
-          <Image
-            src="/images/bnpl/bnpl-hero2.jpg"
-            alt="Young woman in a community store dialing a USSD code on a feature phone"
-            fill
-            priority
-            sizes="100vw"
-            style={{ objectFit: 'cover', objectPosition: 'center 25%' }}
-          />
+          <motion.div
+            aria-hidden
+            animate={{ scale: [1.04, 1.1, 1.04] }}
+            transition={{
+              duration: 22,
+              repeat: Infinity,
+              ease: 'easeInOut',
+            }}
+            style={{
+              position: 'absolute',
+              // Oversized so zoom animates inside a larger bitmap (less soft upscale)
+              inset: '-8%',
+              willChange: 'transform',
+            }}
+          >
+            <Image
+              quality={90}
+              src="/images/bnpl/bnpl-hero2.jpg"
+              alt="Young woman in a community store dialing a USSD code on a feature phone"
+              fill
+              priority
+              // Tall mobile cover needs height-driven pixels; 100vw alone under-fetches
+              sizes="(max-width: 768px) 2560px, (max-width: 1200px) 100vw, 1920px"
+              style={{ objectFit: 'cover', objectPosition: 'center 25%' }}
+            />
+          </motion.div>
           <Box
             style={{
               position: 'absolute',
