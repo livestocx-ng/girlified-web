@@ -110,7 +110,7 @@ const BnplPage = () => {
       >
         <Box style={{ position: 'absolute', inset: 0, overflow: 'hidden', zIndex: 0 }}>
           <Image
-            src="/images/bnpl/bnpl-hero.jpg"
+            src="/images/bnpl/bnpl-hero2.jpg"
             alt="Young woman in a community store dialing a USSD code on a feature phone"
             fill
             priority
@@ -122,7 +122,7 @@ const BnplPage = () => {
               position: 'absolute',
               inset: 0,
               background:
-                'linear-gradient(180deg, rgba(12, 9, 11, 0.1) 0%, rgba(12, 9, 11, 0.25) 45%, rgba(12, 9, 11, 0.75) 100%)',
+                'linear-gradient(180deg, rgba(12, 9, 11, 0.1) 0%, rgba(12, 9, 11, 0.5) 45%, rgba(12, 9, 11, 0.75) 100%)',
               pointerEvents: 'none',
             }}
           />
@@ -210,11 +210,36 @@ const BnplPage = () => {
 
             <Grid.Col span={{ base: 12, md: 5 }}>
               <motion.div
-                initial={{ opacity: 0, y: 28 }}
+                initial={{ opacity: 0, y: 36 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.65, delay: 0.1 }}
+                transition={{ duration: 0.7, delay: 0.12 }}
               >
-                <LocationSearch />
+                <Stack gap="lg" align="center">
+                  <Box
+                    visibleFrom="md"
+                    style={{
+                      position: 'relative',
+                      width: 'clamp(110px, 26vw, 180px)',
+                      aspectRatio: '1024 / 1536',
+                      filter: 'drop-shadow(0 22px 36px rgba(0, 0, 0, 0.42))',
+                      transform: 'translateY(8px) rotate(1deg)',
+                      transformOrigin: 'center bottom',
+                    }}
+                  >
+                    <Image
+                      src="/images/bnpl/bnpl-phone-mockup1.png"
+                      alt="Feature phone showing Girlified USSD code *347*488#"
+                      fill
+                      priority
+                      sizes="180px"
+                      style={{ objectFit: 'contain' }}
+                    />
+                  </Box>
+
+                  <Box style={{ width: '100%' }}>
+                    <LocationSearch />
+                  </Box>
+                </Stack>
               </motion.div>
             </Grid.Col>
           </Grid>
