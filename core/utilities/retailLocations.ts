@@ -1287,9 +1287,1396 @@ export const retailLocations: RetailLocation[] = [
     "phone": "7043686597",
     "lat": 9.436666096,
     "lng": 8.983413231
+  },
+  ////////////LAGOS LOCATIONS////////////
+
+  {
+    "id": 164,
+    "name": "Healthrite Pharmacy",
+    "address": "72 Akerele Street, Surulere, Lagos",
+    "phone": "9168675007",
+    "lat": 6.5028,
+    "lng": 3.3547
+  },
+  {
+    "id": 165,
+    "name": "Elbeth Community Pharma Plus",
+    "address": "Isashi, 28 Celestial Rd, Ojo, Lagos 102101, Lagos",
+    "phone": "8029093053",
+    "lat": 6.506288338780389,
+    "lng": 3.164605733056565
+  },
+  {
+    "id": 166,
+    "name": "Adijat Olayinka Store",
+    "address": "2, Abiola Oluwo Street, Odo Egiri, Epe, Lagos",
+    "phone": "8064189280",
+    "lat": 6.6098543896073805,
+    "lng": 3.9953006130265583
+  },
+  {
+    "id": 167,
+    "name": "Westgate Lifecare Supermarket",
+    "address": "1 The Apostolic Church Cl, Isheri, Lagos 105102",
+    "phone": "8113760000",
+    "lat": 6.6348,
+    "lng": 3.3752
+  },
+  {
+    "id": 331,
+    "name": "Opeyemi Provision Store",
+    "address": "CJX7+Q3X, Ogunremi St, Eti-Osa, Lagos 106104, Lagos",
+    "phone": "8131514603",
+    "lat": 6.449552020869467,
+    "lng": 3.6127506888393652
+  },
+  //////ABUJA/////
+  {
+    "id": 168,
+    "name": "H-MEDIX Pharmacy and Supermarket",
+    "address": "Adetokunbo Ademola Cres, Wuse 2, Abuja 904101",
+    "phone": "8189473860",
+    "lat": 9.0767,
+    "lng": 7.4769
+  },
+  {
+    "id": 169,
+    "name": "H-Medix Pharmacy & Supermarket (Ahmadu Bello Way)",
+    "address": "Plot 36 Lagos Cres, Garki, Abuja 900110",
+    "phone": "8098954315",
+    "lat": 9.0315,
+    "lng": 7.4912
+  },
+  {
+    "id": 170,
+    "name": "PayGreens Supermarket",
+    "address": "68 Adetokunbo Ademola Cres, Wuse 2, Abuja 904101",
+    "phone": "+31 6 45619180",
+    "lat": 9.0792,
+    "lng": 7.4795
+  },
+  {
+    "id": 171,
+    "name": "Chadec Pharmacy Ltd",
+    "address": "Suite A09, Maitama Shopping Complex, Chalawa Cres, Maitama, Abuja 904101, Federal Capital Territory",
+    "phone": "8033057543",
+    "lat": 9.088699860425626,
+    "lng": 7.497720823428848
+  },
+  {
+    "id": 172,
+    "name": "Mummy Friday foodstuffs store kabusa",
+    "address": "WCXV+V2H, Kabusa 900107, Federal Capital Territory",
+    "phone": "8080059434",
+    "lat": 8.949074713913085,
+    "lng": 7.442448272302112
+  },
+  //////Rivers/////
+  {
+    "id": 173,
+    "name": "Omoku Main-market Plaza",
+    "address": "8MV4+RQ2 Obrikom, Road, Omoku 510103, Rivers",
+    "phone": "09159528896",
+    "lat": 5.344670556323151,
+    "lng": 6.656872335690986
+  },
+  {
+    "id": 174,
+    "name": "Welt Pharmacy Ltd",
+    "address": "236 Port Harcourt - Aba Expy, Rumuola, Port Harcourt 500102",
+    "phone": "9016000413",
+    "lat": 4.8322,
+    "lng": 7.0054
+  },
+  {
+    "id": 175,
+    "name": "Medicines Mart Pharmacy",
+    "address": "84 Evo Road, GRA Phase 2, Port Harcourt 500272",
+    "phone": "9030002924",
+    "lat": 4.665376397463703,
+    "lng": 7.366257445172682
+  },
+  {
+    "id": 176,
+    "name": "Mattoris Supermarket",
+    "address": "Plot 70 Chief G U Ake Road, Eliozu, Port Harcourt 500102",
+    "phone": "8075620000",
+    "lat": 4.84636931111005,
+    "lng": 6.644538423368719
+  },
+  //////KANO/////
+  {
+    "id": 177,
+    "name": "BIN USMAN PATIENT & MEDICINE STORE",
+    "address": "Kureken Sani 700104, Kano",
+    "phone": "8037491741",
+    "lat": 11.940736855840846,
+    "lng": 8.58264447835057
+  },
+  {
+    "id": 178,
+    "name": "G-Max Store",
+    "address": "Hauren Wanki, Sharada Road, Kofar Na Isa, Kano 720003",
+    "phone": "7035673397",
+    "lat": 12.071658466830192,
+    "lng": 8.454465480802194
+  },
+  {
+    "id": 179,
+    "name": "Barakaat Store",
+    "address": "2 Lodge Rd, Nassarawa, Kano 700213",
+    "phone": "8067224577",
+    "lat": 11.938461627827593,
+    "lng": 8.606894764464151
+  },
+  {
+    "id": 180,
+    "name": "Best Medix Pharmacy and Stores Ltd",
+    "address": "Aminu Kano Way, Kofar Bompai, Kano 700271",
+    "phone": "08030508982",
+    "lat": 11.949447800068171,
+    "lng": 8.533604021083098
+  },
+  {
+    "id": 181,
+    "name": "Hamdala Pharmacy",
+    "address": "WGXM+PCW, Sheka karshen kwalta street, Kumbotso, Kano",
+    "phone": "8099999949",
+    "lat": 12.0072,
+    "lng": 8.5665
+  },
+  //////IBADAN/////
+  {
+    "id": 182,
+    "name": "Adelani Thomas Adesope",
+    "address": "Suite 24, Lailad Shopping Complex, Samonda, Igangan 201007, Oyo",
+    "phone": "08022590739",
+    "lat": 7.686605045767371,
+    "lng": 3.1777338223671308
+  },
+  {
+    "id": 183,
+    "name": "Finrel Pharmacy and Supermarket",
+    "address": "Adegbayi Junction, Old Ife Road, Ibadan 200113, Oyo",
+    "phone": "8137072624",
+    "lat": 7.3865,
+    "lng": 3.9881
+  },
+  {
+    "id": 184,
+    "name": "Emcare Pharmacy and Supermarket",
+    "address": "Akala Expressway, Oluyole Extension, Ibadan 200273, Oyo",
+    "phone": "8120617353",
+    "lat": 7.974389809163747,
+    "lng": 3.24332230276084
+  },
+  {
+    "id": 185,
+    "name": "Minarets Pharmacy and Supermarket",
+    "address": "Akufo Road, adjacent Awotan Central Mosque, Apete, Ibadan 200129, Oyo",
+    "phone": "8060863098",
+    "lat": 7.4589,
+    "lng": 3.8642
+  },
+  {
+    "id": 186,
+    "name": "Medville Pharmacy & Supermarket",
+    "address": "Osuntokun Avenue, Secretariat Rd, adjacent Zenith Bank, Old Bodija, Ibadan 200221, Oyo",
+    "phone": "8140464864",
+    "lat": 8.108018731758667,
+    "lng": 4.242892194658443
+  },
+  //////ENUGU/////
+  {
+    "id": 187,
+    "name": "Alpha Pharmacy & Stores (Agbani)",
+    "address": "105 Agbani Rd, Achara Layout, Enugu 400107, Enugu",
+    "phone": "9062440949",
+    "lat": 6.4182,
+    "lng": 7.4936
+  },
+  {
+    "id": 188,
+    "name": "MaxHub Pharmacy",
+    "address": "86 Zik's Avenue, Uwani, Enugu 400009, Enugu",
+    "phone": "9018731374",
+    "lat": 6.4254,
+    "lng": 7.4961
+  },
+  {
+    "id": 189,
+    "name": "Open Heaven Pharmacy",
+    "address": "28B Park Ln, GRA, Enugu 400102, Enugu",
+    "phone": "7085302156",
+    "lat": 6.4585,
+    "lng": 7.4912
+  },
+  {
+    "id": 190,
+    "name": "Alpha Pharmacy Stores (Edinburgh)",
+    "address": "32 Edinburgh Road, Independence Layout, Enugu 400102, Enugu",
+    "phone": "8098346916",
+    "lat": 6.4378,
+    "lng": 7.5143
+  },
+  {
+    "id": 191,
+    "name": "Roban Stores & Pharmacy",
+    "address": "Plot 12 Bisalla Road, Independence Layout, Enugu 400102, Enugu",
+    "phone": "8033245100",
+    "lat": 6.4419,
+    "lng": 7.5258
+  },
+  //////ANAMBRA/////
+  {
+    "id": 192,
+    "name": "Peez Superstores And Pharmacy",
+    "address": "Arthur Eze Avenue, Awka 420110, Anambra",
+    "phone": "8172860507",
+    "lat": 6.2291,
+    "lng": 7.0813
+  },
+  {
+    "id": 193,
+    "name": "Betacure Pharmacy and Stores Ltd",
+    "address": "No 1, Graceland Old INEC Road, Okpuno, Awka 420211, Anambra",
+    "phone": "9027922107",
+    "lat": 6.2415,
+    "lng": 7.0748
+  },
+  {
+    "id": 194,
+    "name": "We Care Pharmacy & Supermart",
+    "address": "Zik Avenue, Awka 420110, Anambra",
+    "phone": "8037418820",
+    "lat": 6.2177,
+    "lng": 7.0754
+  },
+  {
+    "id": 195,
+    "name": "9ice Day Stores and Pharmacy",
+    "address": "Commissioners' Quarters, Ifite Road, Awka 420112, Anambra",
+    "phone": "9033043000",
+    "lat": 6.2356,
+    "lng": 7.0921
+  },
+  {
+    "id": 196,
+    "name": "Crunchies & Everyday Supermart Pharmacy",
+    "address": "Enugu-Onitsha Expressway, Aroma Junction, Awka 420108, Anambra",
+    "phone": "8099901122",
+    "lat": 6.2248,
+    "lng": 7.0867
+  },
+
+  //////EDO/////
+  {
+    "id": 197,
+    "name": "Real Care Pharmacy And Supermarket",
+    "address": "Ekenhuan Rd, Ogogugbo, Benin City 300102, Edo",
+    "phone": "8138814290",
+    "lat": 7.395973079028543,
+    "lng": 6.061899241088024
+  },
+  {
+    "id": 198,
+    "name": "IK Pharmacy & Supermarket",
+    "address": "48 Sakponba Rd, Oka, Benin City 300102, Edo",
+    "phone": "8107219389",
+    "lat": 7.270325457897886,
+    "lng": 6.346799810389845
+  },
+  {
+    "id": 199,
+    "name": "Caromel Care Pharmacy and Supermarket",
+    "address": "16 Oba Eweka Street, Oka, Benin City 300102, Edo",
+    "phone": "8112351111",
+    "lat": 7.104229702475825,
+    "lng": 6.6915644334790105
+  },
+  {
+    "id": 200,
+    "name": "Rivicos Pharmacy And Supermarket",
+    "address": "261 Benin-Agbor Hwy, Ikpoba Hill, Benin City 300104, Edo",
+    "phone": "7055220617",
+    "lat": 6.3489,
+    "lng": 5.6542
+  },
+  {
+    "id": 201,
+    "name": "Phil-Hallmark Supermarket & Pharmacy",
+    "address": "89 Sapele Road, Oka, Benin City 300102, Edo",
+    "phone": "8056429910",
+    "lat": 6.3084,
+    "lng": 5.6279
+  },
+  //////OGUN/////
+  {
+    "id": 202,
+    "name": "HoneyVille Pharmacy & Supermarket",
+    "address": "Obada Rd, Abeokuta 110104, Ogun",
+    "phone": "7037990124",
+    "lat": 6.954355965421771,
+    "lng": 3.9397010007328293
+  },
+  {
+    "id": 203,
+    "name": "Bloom Pharmacy Abeokuta",
+    "address": "onikoko, 30 Adigbe, Abeokuta 110001, Ogun State",
+    "phone": "808023792241",
+    "lat": 7.138707634456174,
+    "lng": 3.309963261070338
+  },
+  {
+    "id": 204,
+    "name": "Vanguard Pharmacy (MKO Branch)",
+    "address": "18 Justice Remi Jacobs Street, Leme, Abeokuta 111102, Ogun",
+    "phone": "8054068710",
+    "lat": 6.486804816621408,
+    "lng": 4.394836313150416
+  },
+  {
+    "id": 205,
+    "name": "Adiel Pharmacy",
+    "address": "Market Street, opposite Providence Villa, behind Ifelodun LCDA Secretariat, Oru 120106, Ogun State",
+    "phone": "8150737497",
+    "lat": 6.969367845502858,
+    "lng": 3.9368820117636467
+  },
+  {
+    "id": 206,
+    "name": "ST. Cyprian Pharmacy",
+    "address": "Atan 112103, Ogun State",
+    "phone": "8060982203",
+    "lat": 6.680634429411832,
+    "lng": 3.0888634000918884
+  },
+  //////AKWA IBOM/////  
+  {
+    "id": 207,
+    "name": "Market Square",
+    "address": "78 Eket - Oron Rd, Eket 524102, Akwa Ibom",
+    "phone": "7000611007",
+    "lat": 4.646391737256463,
+    "lng": 7.934657056354087
+  },
+  {
+    "id": 208,
+    "name": "Kings Care Drugs and Stores",
+    "address": "68 Ikot Ekpene Road by Ukaegbu Junction, Ogbor Hill, Akwa Ibom",
+    "phone": "9013731194",
+    "lat": 5.1967356246184195,
+    "lng": 7.706813501667471
+  },
+  {
+    "id": 209,
+    "name": "Med-Del Pharmacy and Mini-Mart",
+    "address": "413 Nwaniba Road, Uyo 520101, Akwa Ibom",
+    "phone": "9156039070",
+    "lat": 5.0367,
+    "lng": 7.9682
+  },
+  {
+    "id": 210,
+    "name": "Healthmart-Apex Pharmacy",
+    "address": "114 Udo Umana St, opposite Uyo Township Stadium, Uyo 520102, Akwa Ibom",
+    "phone": "8034869908",
+    "lat": 4.991871146607962,
+    "lng": 7.551790713787513
+  },
+  {
+    "id": 211,
+    "name": "De-Choice Mall & Pharmacy",
+    "address": "Ikot Ekpene Road, Ibom Plaza, Uyo 520101, Akwa Ibom",
+    "phone": "8023157780",
+    "lat": 5.0338,
+    "lng": 7.9265
+  },
+  //////DELTA/////
+  {
+    "id": 212,
+    "name": "Everyday Supermarket (Summit Road)",
+    "address": "Beatrice Edoziem Plaza, Summit Rd, Umuagu, Asaba 320242, Delta",
+    "phone": "9139349713",
+    "lat": 6.2124,
+    "lng": 6.7082
+  },
+  {
+    "id": 213,
+    "name": "Roban Stores Asaba",
+    "address": "Government House Rd, Isieke, Asaba 320242, Delta",
+    "phone": "9084957103",
+    "lat": 6.2051,
+    "lng": 6.7158
+  },
+  {
+    "id": 214,
+    "name": "Medplus Pharmacy - Summit Asaba",
+    "address": "Everyday Supermarket, Summit Rd, Umuagu, Asaba 320242, Delta",
+    "phone": "8054030565",
+    "lat": 6.2125,
+    "lng": 6.7084
+  },
+  {
+    "id": 215,
+    "name": "Mega Bliss Pharmacy Asaba",
+    "address": "38 Okpanam Rd, GRA Phase I, Okpanam 320108, Delta",
+    "phone": "8127570515",
+    "lat": 6.2189,
+    "lng": 6.6914
+  },
+  {
+    "id": 216,
+    "name": "GABBS Supermarket",
+    "address": "Gabbs Shopping Mall, 60 Okpanam Rd, Central Area, Asaba 320108, Delta",
+    "phone": "8166790112",
+    "lat": 6.2162,
+    "lng": 6.6975
+  },
+  //////imo state/////
+  {
+    "id": 217,
+    "name": "Sure Care Supermarket and Pharmacy",
+    "address": "Area N Ring Rd, New Owerri, Owerri 460281, Imo",
+    "phone": "9068881953",
+    "lat": 5.4792,
+    "lng": 7.0018
+  },
+  {
+    "id": 218,
+    "name": "Everyday Supermarket Emporium 4",
+    "address": "Israel Nwoba St, Owerri 460281, Imo",
+    "phone": "7068677041",
+    "lat": 5.4854,
+    "lng": 7.0261
+  },
+  {
+    "id": 219,
+    "name": "Medicafe Pharmacy",
+    "address": "Owerri Club Plaza, Aladinma, adjacent Mangrove Fast Food, Owerri 460231, Imo",
+    "phone": "7017421434",
+    "lat": 5.4926,
+    "lng": 7.0435
+  },
+  {
+    "id": 220,
+    "name": "Vision Drug Impex Services Nigeria Limited",
+    "address": "26 School Rd, Owerri 460281, Imo",
+    "phone": "8033214490",
+    "lat": 5.4871,
+    "lng": 7.0329
+  },
+  {
+    "id": 221,
+    "name": "Everyday Supermarket Emporium 7",
+    "address": "MCC Road / Dick Tiger Junction, Trans Egbu, Owerri 460242, Imo",
+    "phone": "7068677041",
+    "lat": 5.4819,
+    "lng": 7.0512
+
+  },
+
+  ////Kwara/////
+
+  {
+    "id": 222,
+    "name": "Royal Mariam Medicine Store Yashikira",
+    "address": "Yashikera 242102, Kwara",
+    "phone": "08072170999",
+    "lat": 9.767653650550919,
+    "lng": 3.3969339367479967
+  },
+  {
+    "id": 223,
+    "name": "MegaMed Pharmacy",
+    "address": "193/272 Ibrahim Taiwo Rd, beside Chupet Store, Kwara",
+    "phone": "7078399996",
+    "lat": 9.73992140411382,
+    "lng": 4.206405473267973
+  },
+  {
+    "id": 224,
+    "name": "One Step Pharmacy",
+    "address": "Surulere Rd, Abdul Azeez Attah Road, Ilorin 240281, Kwara",
+    "phone": "8066601514",
+    "lat": 8.4721,
+    "lng": 4.5398
+  },
+  {
+    "id": 225,
+    "name": "Zimapharm Pharmacy and Stores",
+    "address": "43 University Rd, Old Sawmill, Tanke, Ilorin 240102, Kwara",
+    "phone": "8106225017",
+    "lat": 8.4826,
+    "lng": 4.6064
+  },
+  {
+    "id": 226,
+    "name": "Aromokeye Pharmacy",
+    "address": "88 Balogun Fulani Road, Ilorin 240101, Kwara",
+    "phone": "8033841125",
+    "lat": 8.4912,
+    "lng": 4.5519
+  },
+  ///Osun/////
+  {
+    "id": 227,
+    "name": "Vanguard Pharmacy (Powerline Branch)",
+    "address": "Power Line Ln, New Ikirun Rd, Osogbo 230103, Osun",
+    "phone": "8054068710",
+    "lat": 7.147253669707228,
+    "lng": 4.523808415230447
+  },
+  {
+    "id": 228,
+    "name": "Vanguard Pharmacy (Technical College Branch)",
+    "address": "Opposite Government Technical College, Ede (Old) Road, Osogbo 230284, Osun",
+    "phone": "8054068710",
+    "lat": 8.006791136448754,
+    "lng": 4.89393402003845
+  },
+  {
+    "id": 229,
+    "name": "Trumax Pharmacy",
+    "address": "Oke-Fia / Alekuwodo Area, Osogbo 230284, Osun",
+    "phone": "8159026819",
+    "lat": 7.7745,
+    "lng": 4.5418
+  },
+  {
+    "id": 230,
+    "name": "Ola Egbon Pharmacy and Supermarket",
+    "address": "Gbongan-Ibadan Road, Osogbo 230284, Osun",
+    "phone": "8105180936",
+    "lat": 8.033792655344213,
+    "lng": 4.649667377401935
+  },
+  {
+    "id": 231,
+    "name": "Justrite Superstore & Pharmacy (Osogbo)",
+    "address": "Km 3, Gbongan-Osogbo Expressway, Osogbo 230284, Osun",
+    "phone": "8090404040",
+    "lat": 7.7589,
+    "lng": 4.5215
+  },
+  /////Ondo
+  {
+    "id": 232,
+    "name": "Covent Provision Shop",
+    "address": "Ondo Road, Akure 340110, Ondo",
+    "phone": "8039339058",
+    "lat": 7.265200753931895,
+    "lng": 5.171928837098837
+  },
+  {
+    "id": 233,
+    "name": "HugeWorth Pharmacy Akure (Oda Road)",
+    "address": "Oda Rd, opposite SUBEB, Akure 340110, Ondo",
+    "phone": "7061043635",
+    "lat": 7.41138393487496,
+    "lng": 5.007040621464798
+  },
+  {
+    "id": 234,
+    "name": "Demmy Pharmacy And Supermarket",
+    "address": "12 FUTA Campus Main Rd, Southgate, Akure 340110, Ondo",
+    "phone": "8035066627",
+    "lat": 6.747925211278549,
+    "lng": 4.883053637044743
+  },
+  {
+    "id": 235,
+    "name": "Matador Dafon House Pharmacy",
+    "address": "Old Garage, Akure South, Akure 340110, Ondo",
+    "phone": "8035014866",
+    "lat": 6.360112686915421,
+    "lng": 4.79130466307158
+  },
+  {
+    "id": 236,
+    "name": "HugeWorth Pharmacy (Igbatoro Road)",
+    "address": "Opposite Immigration Office, Igbatoro Road, Akure 340106, Ondo",
+    "phone": "7061043635",
+    "lat": 7.2481,
+    "lng": 5.2163
+  },
+  ////Cross River/////
+  {
+    "id": 237,
+    "name": "DULOS PHARMACY",
+    "address": "located in a plaza, 2 Eastern Hwy, opposite UNICAL Sec Sch, University of Calaba, Calabar 540281, Cross River",
+    "phone": "8064093856",
+    "lat": 4.94320784206906,
+    "lng": 8.321727641537446
+  },
+  {
+    "id": 238,
+    "name": "Bez Pharmacy",
+    "address": "26 Etta Agbor Road, Akim Qua Town, Cross River",
+    "phone": "8106191743",
+    "lat": 6.7317682691548795,
+    "lng": 8.779777550883775
+  },
+  {
+    "id": 239,
+    "name": "Kamel Pharmacy",
+    "address": "90B Goldie St, Efut Ekondo, Calabar 540281, Cross River",
+    "phone": "8037453926",
+    "lat": 4.9519,
+    "lng": 8.3298
+  },
+  {
+    "id": 240,
+    "name": "Maxicare Pharmacy, Calabar",
+    "address": "72 IBB Way, Akim Qua Town, Calabar 540281, Cross River",
+    "phone": "9064485487",
+    "lat": 4.9625,
+    "lng": 8.3389
+  },
+  {
+    "id": 241,
+    "name": "Crunchies & SPAR Supermarket Calabar",
+    "address": "Calabar Mall, MCC Road, Calabar 540222, Cross River",
+    "phone": "8099901122",
+    "lat": 4.9781,
+    "lng": 8.3425
+  },
+  ///Abia////
+  {
+    "id": 242,
+    "name": "Emerson Blessed Pharmacy",
+    "address": "33 Lagos St, Umuahia 440236, Abia",
+    "phone": "8037127955",
+    "lat": 5.5245,
+    "lng": 7.4932
+  },
+  {
+    "id": 243,
+    "name": "Grace and Mercy Pharmacy",
+    "address": "41 Lagos St, Umuahia 440221, Abia",
+    "phone": "7038050499",
+    "lat": 5.5249,
+    "lng": 7.4938
+  },
+  {
+    "id": 244,
+    "name": "Jezillion Stores And Pharmacy",
+    "address": "225 Finbarrs Rd, Umu Obasi, Umuahia 440236, Abia",
+    "phone": "8063365411",
+    "lat": 5.5312,
+    "lng": 7.4885
+  },
+  {
+    "id": 245,
+    "name": "MediQuick Pharmacy",
+    "address": "Near Clifford Road, Umuahia 440221, Abia",
+    "phone": "8162926235",
+    "lat": 5.5218,
+    "lng": 7.4951
+  },
+  {
+    "id": 246,
+    "name": "Market Square Supermarket & Pharmacy (Umuahia)",
+    "address": "Umuahia Mall, Bende Road, Umuahia 440236, Abia",
+    "phone": "8090404040",
+    "lat": 5.5364,
+    "lng": 7.4998
+  },
+
+  /////ADAMAWA
+  {
+    "id": 247,
+    "name": "KIRNWU PATIENT MEDICINE STORE LTD",
+    "address": "Main Market, NO. 020 Lumore Gari Road, Oppt, Gulak 651113, Adamawa",
+    "phone": "08127407832",
+    "lat": 10.806889210025629,
+    "lng": 13.458909603187958
+  },
+  {
+    "id": 248,
+    "name": "Glooba Pharmacy Ltd",
+    "address": "Besides Dunamis Church, Bachure Rd, Jimeta, Yola 640211, Adamawa",
+    "phone": "8066361822",
+    "lat": 8.115552591108656,
+    "lng": 12.047996772432032
+  },
+  {
+    "id": 249,
+    "name": "Alfijir Pharmacy & Stores",
+    "address": "Modibbo Adama Way,Adamawa",
+    "phone": "8037894412",
+    "lat": 9.604687924084256,
+    "lng": 11.791054302118258
+  },
+  {
+    "id": 250,
+    "name": "Jimeta Central Pharmacy",
+    "address": "142 Muhammad Mustafa Wy, Jimeta, Yola 640282, Adamawa",
+    "phone": "8033665153",
+    "lat": 10.095415763667726,
+    "lng": 12.33395204315307
+  },
+  {
+    "id": 251,
+    "name": "Madugu Supermarket & Pharmacy",
+    "address": "Galadima Aminu Way, Jimeta, Yola 640101, Adamawa",
+    "phone": "8054419023",
+    "lat": 9.2792,
+    "lng": 12.4583
+  },
+  /////BAYELSA/////
+  {
+    "id": 252,
+    "name": "Bukason De Great Pharmacy",
+    "address": "Bayelsa YENAGOA, Ekeremor 560001, Bayelsa",
+    "phone": "08111287053",
+    "lat": 5.0673705974786065,
+    "lng": 5.785008378029704
+  },
+  {
+    "id": 253,
+    "name": "Denson Pharmacy",
+    "address": "Opposite Shell Road, Opolo, Mbiama-Yenagoa Road, Yenagoa 569101, Bayelsa",
+    "phone": "8037092241",
+    "lat": 4.9492,
+    "lng": 6.3351
+  },
+  {
+    "id": 254,
+    "name": "Cyrandy Pharmacy Diagnostics and Stores",
+    "address": "Good News St, before Bakery Rd, Azikoro, Yenagoa 569101, Bayelsa",
+    "phone": "8069767285",
+    "lat": 4.55233830074977,
+    "lng": 6.032663197525696
+  },
+  {
+    "id": 255,
+    "name": "Empro Pharmacy",
+    "address": "Akenfa 3, Mbiama-Yenagoa Road, Yenagoa 569101, Bayelsa",
+    "phone": "8035528190",
+    "lat": 4.534638175499284,
+    "lng": 6.402545235820966
+  },
+  {
+    "id": 256,
+    "name": "Market Square Supermarket & Pharmacy (Yenagoa)",
+    "address": "Isaac Boro Expressway, Kpansia, Yenagoa 569101, Bayelsa",
+    "phone": "8090404040",
+    "lat": 4.9385,
+    "lng": 6.3042
+  },
+  ////Benue////
+  {
+    "id": 257,
+    "name": "First Fertility One Stop Medicare Mall",
+    "address": "16 Atom Kpera Road, opposite Makurdi International School, High Level, Makurdi 970101, Benue",
+    "phone": "8038129763",
+    "lat": 7.7168,
+    "lng": 8.5221
+  },
+  {
+    "id": 258,
+    "name": "Rovi Pharmaceuticals Ltd",
+    "address": "13 Iorkyaa Ako Street, High Level, Makurdi 980001, Benue",
+    "phone": "8037952714",
+    "lat": 7.7214,
+    "lng": 8.5259
+  },
+  {
+    "id": 259,
+    "name": "Hesera Pharmacy & Stores",
+    "address": "Senator Akume Way, Hange, Makurdi 970101, Benue",
+    "phone": "8036227517",
+    "lat": 7.7042,
+    "lng": 8.5118
+  },
+  {
+    "id": 260,
+    "name": "Sudo Pee Supermarket",
+    "address": "12 Cassini Ibrahim Road, Wurukum, Makurdi 970101, Benue",
+    "phone": "8065129904",
+    "lat": 7.7272,
+    "lng": 8.5439
+  },
+  {
+    "id": 261,
+    "name": "Tito Gate Supermarket & Pharmacy",
+    "address": "Kashim Ibrahim Road, Old GRA, Makurdi 970101, Benue",
+    "phone": "8034506118",
+    "lat": 7.7345,
+    "lng": 8.5321
+  },
+  /////BORNO/////
+  {
+    "id": 262,
+    "name": "Alhaji Bello Galadima Shopping Complex",
+    "address": "Biu Rd, Ibrahim Baidu 603103, Borno",
+    "phone": "08024479119",
+    "lat": 10.503596510119257,
+    "lng": 11.843882168001807
+  },
+  {
+    "id": 263,
+    "name": "AJUS Pharmacy & Stores",
+    "address": "Shehu Laminu Way, Post Office Area, MMC, Maiduguri 600212, Borno",
+    "phone": "8133936317",
+    "lat": 13.092263534888515,
+    "lng": 13.817077525987107
+  },
+  {
+    "id": 264,
+    "name": "Vima medical clinic",
+    "address": "G/wakane, LGA, Gwoza 070802, Borno",
+    "phone": "07080024669",
+    "lat": 11.081597712788502,
+    "lng": 13.68891015790692
+  },
+  {
+    "id": 265,
+    "name": "Zaimah Pharmacy & Provisions",
+    "address": "Lagos St, Maiduguri 600282, Borno",
+    "phone": "8034568958",
+    "lat": 10.64929860363247,
+    "lng": 12.901910068968514
+  },
+  {
+    "id": 266,
+    "name": "Borno Express Supermarket & Pharmacy",
+    "address": "Kano-Jos Road, Bulumkutu, Maiduguri 600282, Borno",
+    "phone": "8028843190",
+    "lat": 11.8256,
+    "lng": 13.0987
+  },
+
+  ///////Ebonyi/////
+  {
+    "id": 267,
+    "name": "Octovia Pharmacy and Stores",
+    "address": "29 Water Works Rd, Azuiyi Udene, Abakaliki 480105, Ebonyi",
+    "phone": "8037784233",
+    "lat": 6.3268,
+    "lng": 8.1114
+  },
+  {
+    "id": 268,
+    "name": "DNG Pharmacy and Mart",
+    "address": "Adjacent Pastoral Center, Kpiri Kpiri, Abakaliki 480101, Ebonyi",
+    "phone": "7040231289",
+    "lat": 6.3389,
+    "lng": 8.1052
+  },
+  {
+    "id": 269,
+    "name": "Clinix Pharmacy and Stores",
+    "address": "26 New Market Rd, Abakaliki 480101, Ebonyi",
+    "phone": "8064981040",
+    "lat": 6.3215,
+    "lng": 8.1187
+  },
+  {
+    "id": 270,
+    "name": "Clanol Pharmacy Ltd",
+    "address": "28 Ogoja Rd, Abakaliki 480101, Ebonyi",
+    "phone": "8037417412",
+    "lat": 6.3249,
+    "lng": 8.1146
+  },
+  {
+    "id": 271,
+    "name": "Roban Stores & Pharmacy (Abakaliki)",
+    "address": "Afikpo Road, near Abakaliki International Market, Abakaliki 480106, Ebonyi",
+    "phone": "8033245100",
+    "lat": 6.3142,
+    "lng": 8.1095
+  },
+  //////Ekiti/////
+  {
+    "id": 272,
+    "name": "Taj Pharmacy and Supermarket Ado Ekiti",
+    "address": "Shop 2 & 3, Housing Lockup Shops, Housing Roundabout, Afao Road, Ado Ekiti 360102, Ekiti",
+    "phone": "8062305660",
+    "lat": 7.6442,
+    "lng": 5.2389
+  },
+  {
+    "id": 273,
+    "name": "Tolu Pakad Pharmacy and Stores",
+    "address": "No 60 University Teaching Hospital Road, Ado Ekiti 360101, Ekiti",
+    "phone": "8035774907",
+    "lat": 7.6385,
+    "lng": 5.2241
+  },
+  {
+    "id": 274,
+    "name": "W.Oba Pharmacy & Supermarket",
+    "address": "No 7 Similoluwa Street, Ado-Ekiti 360101, Ekiti",
+    "phone": "7032642570",
+    "lat": 7.6258,
+    "lng": 5.2214
+  },
+  {
+    "id": 275,
+    "name": "Aromokeye Pharmacy, Veterinary & Agro",
+    "address": "Adehun Area, Olohunloseyi Shopping Plaza, Km 3 Ado - Iworoko - Ifaki Rd, Ado Ekiti 360213, Ekiti",
+    "phone": "8030421279",
+    "lat": 7.6518,
+    "lng": 5.2312
+  },
+  {
+    "id": 276,
+    "name": "Kessington Supermarket & Pharmacy",
+    "address": "24 Ajilosun Street, Ado Ekiti 360101, Ekiti",
+    "phone": "8033884120",
+    "lat": 7.6142,
+    "lng": 5.2265
+  },
+  ///////GOMBE/////
+  {
+    "id": 277,
+    "name": "Haidar Pharmacy & Store",
+    "address": "Federal Lowcost Road, Gombe 760251, Gombe",
+    "phone": "9138572344",
+    "lat": 10.2896,
+    "lng": 11.1672
+  },
+  {
+    "id": 278,
+    "name": "Nasara Mart Pharmacy (Bauchi Road)",
+    "address": "After APC Square, Bauchi - Gombe Rd, Gombe 760253, Gombe",
+    "phone": "9039013731",
+    "lat": 10.2841,
+    "lng": 11.1584
+  },
+  {
+    "id": 279,
+    "name": "Nasara Mart Pharmacy (Sabo Line)",
+    "address": "112 Sabo Line, Gombe 760253, Gombe",
+    "phone": "9039013731",
+    "lat": 10.2915,
+    "lng": 11.1748
+  },
+  {
+    "id": 280,
+    "name": "Aliyu Mega Pharmacy",
+    "address": "32 Main Market Road, Gombe 760253, Gombe",
+    "phone": "8132233906",
+    "lat": 10.2932,
+    "lng": 11.1781
+  },
+  {
+    "id": 281,
+    "name": "Gombe Jewel Supermarket & Pharmacy",
+    "address": "New Commercial Layout, Tumfure, Gombe 760251, Gombe",
+    "phone": "8065518820",
+    "lat": 10.2798,
+    "lng": 11.1425
+  },
+
+  /////JIGAWA/////
+  {
+    "id": 282,
+    "name": "Harubest Pharmacy",
+    "address": "Plot No C35, opposite Rasheed Shekoni Teaching Hospital, Jigawa",
+    "phone": "8063385664",
+    "lat": 12.73909081406759,
+    "lng": 8.25884051070785
+  },
+  {
+    "id": 283,
+    "name": "Halogen Medicine Store",
+    "address": "IMG Road, Yalwawa, Dutse 720101, Jigawa",
+    "phone": "8060799309",
+    "lat": 12.929116122409653,
+    "lng": 10.195211827399312
+  },
+  {
+    "id": 284,
+    "name": "Eze Best Medicine Store",
+    "address": "119, behind JM Maraya, Jigawa",
+    "phone": "8066896789",
+    "lat": 11.127005084027886,
+    "lng": 10.057440762684577
+  },
+  {
+    "id": 285,
+    "name": "SKM Pharmacy",
+    "address": "Hakimi Street, Dutse 720101, Jigawa",
+    "phone": "8133852420",
+    "lat": 12.45375795260943,
+    "lng": 10.042279419805745
+  },
+  {
+    "id": 286,
+    "name": "Dutse Royal Supermarket & Pharmacy",
+    "address": "Kiyawa Road, Gida Dubu, Dutse 720101, Jigawa",
+    "phone": "8036149022",
+    "lat": 11.7112,
+    "lng": 9.3504
+  },
+  //////katsina/////
+  {
+    "id": 287,
+    "name": "Katsina Ala Central Market",
+    "address": "Ala, Katsina 820101, Katsina",
+    "phone": "08030939684",
+    "lat": 13.004822575622144,
+    "lng": 7.622143297618484
+  },
+  {
+    "id": 288,
+    "name": "Rahusa Pharmacy & Stores",
+    "address": "9 Kaduna Road, behind General Hospital Katsina, Katsina 820101, Katsina",
+    "phone": "9013309994",
+    "lat": 12.957001326047472,
+    "lng": 7.657463707492244
+  },
+  {
+    "id": 289,
+    "name": "Yousra Mini Mart Stores Ltd",
+    "address": "Nakowa Bread House, 2, opposite UBA, Kofar Kaura Layout, Katsina",
+    "phone": "8069431485",
+    "lat": 13.008091657162915,
+    "lng": 7.674981983797876
+  },
+  {
+    "id": 290,
+    "name": "AK Plaza Supermarket",
+    "address": "Olusegun Obasanjo Dr, Katsina 820101, Katsina",
+    "phone": "8052297740",
+    "lat": 12.9863,
+    "lng": 7.6214
+  },
+  {
+    "id": 291,
+    "name": "Barhim Superstore",
+    "address": "Mani Road, opposite Barhim Housing Estate, Katsina 820102, Katsina",
+    "phone": "8034489102",
+    "lat": 12.986276994739839,
+    "lng": 7.648558137365827
+  },
+  //////  KEBBI
+  {
+    "id": 292,
+    "name": "Leeba Pharmacy",
+    "address": "Opposite A. A. Rano Filling Station, Kebbi",
+    "phone": "9034088326",
+    "lat": 10.331387211662678,
+    "lng": 4.7016806672132665
+  },
+  {
+    "id": 293,
+    "name": "A-A-B ENT NIG LTD BENA",
+    "address": "Ahmadu Bello Way, Kebbi",
+    "phone": "8028048220",
+    "lat": 11.282452561299632,
+    "lng": 5.945115510378985
+  },
+  {
+    "id": 294,
+    "name": "AC Nando Standard Pharmacy Ltd",
+    "address": "Gulumbe Road,Kebbi",
+    "phone": "8066235076",
+    "lat": 11.85135065139575,
+    "lng": 3.654373390452889
+  },
+  {
+    "id": 295,
+    "name": "Al-heri Supermarket",
+    "address": "Emir Haruna Road, Kebbi",
+    "phone": "8035894410",
+    "lat": 12.74508780924224,
+    "lng": 4.519713496931259
+  },
+  {
+    "id": 296,
+    "name": "Kebbi Modern Plaza Supermarket",
+    "address": "Murtala Mohammed Way, near Central Market, Birnin Kebbi 860101, Kebbi",
+    "phone": "8027416630",
+    "lat": 12.4468,
+    "lng": 4.1965
+  },
+  ///////kogi
+  {
+    "id": 297,
+    "name": "FITO Pharmacy Limited",
+    "address": "Jamodu Street, Odo Ere 262103, Kogi",
+    "phone": "8135448431",
+    "lat": 8.24985168412855,
+    "lng": 5.551027635299054
+  },
+  {
+    "id": 298,
+    "name": "Nakad store Ltd",
+    "address": "Phase 2, behind Ankuri Hospital, Kogi",
+    "phone": "8035406666",
+    "lat": 7.400603989071583,
+    "lng": 7.623059165067152
+  },
+  {
+    "id": 299,
+    "name": "Dave Mercy Pharmacy",
+    "address": "425 KPC Plaza, Salihu Ibrahim Street, Township / GRA, Lokoja 260101, Kogi",
+    "phone": "8065854877",
+    "lat": 7.8012,
+    "lng": 6.7385
+  },
+  {
+    "id": 300,
+    "name": "Chisco Supermart",
+    "address": "18 IBB Way, Ganaja Junction, Lokoja 260101, Kogi",
+    "phone": "8056312094",
+    "lat": 7.7714,
+    "lng": 6.7342
+  },
+  {
+    "id": 301,
+    "name": "Alpha Livingspring Pharmacy",
+    "address": "59 Ayangba-Dekina Rd, Anyigba 272102, Kogi",
+    "phone": "08038254747",
+    "lat": 7.504446913449442,
+    "lng": 7.177804963635743
+  },
+
+  ///Nassarawa////
+  {
+    "id": 302,
+    "name": "Greenplace Pharmacy",
+    "address": "Angwan Nungu, Lafia 950101, Nasarawa",
+    "phone": "8033747810",
+    "lat": 8.4962,
+    "lng": 8.5184
+  },
+  {
+    "id": 303,
+    "name": "Central Medical Store",
+    "address": "26A Low Cost Housing, Lafia - Shandam Rd, Lafia 950101",
+    "phone": "8034567890",
+    "lat": 8.5015,
+    "lng": 8.5241
+  },
+  {
+    "id": 304,
+    "name": "Maraf Pharmacy",
+    "address": "Jos Road, Lafia, Nasarawa",
+    "phone": "8123456789",
+    "lat": 8.5124,
+    "lng": 8.5142
+  },
+  {
+    "id": 305,
+    "name": "Keffi Care Pharmacy",
+    "address": "Abuja-Keffi Road, Keffi, Nasarawa",
+    "phone": "8034567890",
+    "lat": 8.8465,
+    "lng": 7.8732
+  },
+  ///Niger////
+  {
+    "id": 306,
+    "name": "Mudos Pharm",
+    "address": "Airport Road, Minna 920101, Niger",
+    "phone": "9053854540",
+    "lat": 9.6184,
+    "lng": 6.5128
+  },
+  {
+    "id": 307,
+    "name": "Pharmachoice Pharmacy",
+    "address": "1 Minna-Zungeru Rd, Minna 920101, Niger",
+    "phone": "8167723642",
+    "lat": 9.6245,
+    "lng": 6.5284
+  },
+  {
+    "id": 308,
+    "name": "Halemax Pharmacy",
+    "address": "London St, Dutsen Kura Gwari, Minna 920101",
+    "phone": "8162843250",
+    "lat": 9.6112,
+    "lng": 6.5349
+  },
+  {
+    "id": 309,
+    "name": "Hilltop Pharmacy",
+    "address": "Ibrahim Kuchi Road, Minna, Niger",
+    "phone": "7037921900",
+    "lat": 9.6318,
+    "lng": 6.5512
+  },
+  {
+    "id": 310,
+    "name": "Minna Central Superstore",
+    "address": "Bosso Road, Minna 920101, Niger",
+    "phone": "8035902214",
+    "lat": 9.6289,
+    "lng": 6.5441
+  },
+
+  /// Sokoto////
+  {
+    "id": 311,
+    "name": "Loma Pharmacy",
+    "address": "25/26 Bauchi Rd, Mabera, Sokoto",
+    "phone": "8166036678",
+    "lat": 13.050947331441336,
+    "lng": 5.258401725462917
+  },
+  {
+    "id": 312,
+    "name": "Pills & Cream store",
+    "address": "20 Abdullahi Fodio Rd, Minanata, Sokoto",
+    "phone": "8035043443",
+    "lat": 13.02762146775845,
+    "lng": 5.186482251091964
+  },
+  {
+    "id": 313,
+    "name": "Blessed Sky Pharmacy",
+    "address": "55 Aliyu Jodi Rd, Sokoto",
+    "phone": "8139778886",
+    "lat": 13.0519,
+    "lng": 5.2489
+  },
+  {
+    "id": 314,
+    "name": "INGACHI patent med store",
+    "address": "Sultan abbakar road, madunka area, Sokoto 210002, Sokoto",
+    "phone": "07067782814",
+    "lat": 13.074501156613259,
+    "lng": 5.254560407962529
+  },
+  {
+    "id": 315,
+    "name": "Life Medix Pharmacy",
+    "address": "Tradefair Road Junction, Old Airport, Sokoto",
+    "phone": "8132722326",
+    "lat": 13.0385,
+    "lng": 5.2294
+  },
+  ///Taraba////
+  {
+    "id": 316,
+    "name": "Bash Salam Pharmacy",
+    "address": "Magami, Jalingo, Taraba",
+    "phone": "8064621394",
+    "lat": 8.8912,
+    "lng": 11.3584
+  },
+  {
+    "id": 317,
+    "name": "Divine Medical",
+    "address": "52 Hammaruwa Way, Mayo-Gwoi, Jalingo",
+    "phone": "8037824619",
+    "lat": 8.8845,
+    "lng": 11.3642
+  },
+  {
+    "id": 318,
+    "name": "JDW Pharmacy",
+    "address": "Palace Way, Jalingo, Taraba",
+    "phone": "8063561874",
+    "lat": 8.8968,
+    "lng": 11.3715
+  },
+  {
+    "id": 319,
+    "name": "Ugopat Pharmacy",
+    "address": "118 Hammaruwa Way, Jalingo, Taraba",
+    "phone": "8181818329",
+    "lat": 8.8879,
+    "lng": 11.3618
+  },
+  {
+    "id": 320,
+    "name": "Dely-Bimbs Pharmacy",
+    "address": "20 Umaru Saleh Street, Jalingo, Taraba",
+    "phone": "8063374734",
+    "lat": 8.8934,
+    "lng": 11.3665
+  },
+  ///Yobe////
+  {
+    "id": 321,
+    "name": "Woskab Pharmacy",
+    "address": "1 Gashua Road, Damaturu, Yobe",
+    "phone": "8036124480",
+    "lat": 10.799813771752701,
+    "lng": 11.642336821064623
+  },
+  {
+    "id": 322,
+    "name": "El-Maduri Pharmacy",
+    "address": "Gujba Road, Damaturu, Yobe",
+    "phone": "8032846596",
+    "lat": 12.875015731918463,
+    "lng": 10.44923554552782
+  },
+  {
+    "id": 323,
+    "name": "Yahz Pharmaceutical",
+    "address": "Maiduguri Road, Damaturu, Yobe",
+    "phone": "74522878",
+    "lat": 12.051757438054096,
+    "lng": 12.098690674171944
+  },
+  {
+    "id": 324,
+    "name": "Gadaka new market",
+    "address": "76PH+Q5G, Garin Jangam 622105, Yobe",
+    "phone": "08060010030",
+    "lat": 11.287125303225677,
+    "lng": 11.227894828654767
+  },
+  {
+    "id": 325,
+    "name": "Al-Amin Superstore",
+    "address": "Phase 1 Housing Estate, Damaturu, Yobe",
+    "phone": "8027153390",
+    "lat": 11.7562,
+    "lng": 11.9635
+  },
+  ///Zamfara////
+  {
+    "id": 326,
+    "name": "Saifu Keystone Pharmacy",
+    "address": "Obasanjo Drive, Unguwar Yerima, Zamfara",
+    "phone": "8024439258",
+    "lat": 11.298016174648483,
+    "lng": 6.493755024724298
+  },
+  {
+    "id": 327,
+    "name": "Ash Shifa Pharmacy",
+    "address": "Ahmadu Bello Way, Gusau 632101, Zamfara",
+    "phone": "8060690198",
+    "lat": 12.78013606140876,
+    "lng": 6.780015396020923
+  },
+  {
+    "id": 328,
+    "name": "Zamfarawa Pharmaceutical",
+    "address": "50 Kaura Namoda Road, Gusau 632101, Zamfara",
+    "phone": "8036185885",
+    "lat": 12.986667011099382,
+    "lng": 6.490668180422261
+  },
+  {
+    "id": 329,
+    "name": "Gusau Royal Pharmacy",
+    "address": "Sokoto Road, Tudun Wada, Gusau, Zamfara",
+    "phone": "8038283217",
+    "lat": 12.1689,
+    "lng": 6.6581
+  },
+  {
+    "id": 330,
+    "name": "Zaria-Gusau Plaza Supermarket",
+    "address": "Canteen Area, Gusau 632101, Zamfara",
+    "phone": "8129008556",
+    "lat": 12.1625,
+    "lng": 6.6694
   }
 ];
-
 export const MAP_CENTER: [number, number] = [10.082510, 8.790649];
 
 export const getMapBounds = (): [[number, number], [number, number]] => {
