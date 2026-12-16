@@ -12,14 +12,16 @@ import { Anchor, Box, Container, Grid, Group, Image, Stack, Text } from '@mantin
 
 const storeButtons = [
   {
-    href: 'https://apps.apple.com/ng/app/saifeai/id6760655286',
+    href: '#',
+    // href: 'https://apps.apple.com/ng/app/saifeai/id6760655286',
     icon: '/icons/icon_appstore.png',
     label: 'Download on the',
     store: 'App Store',
     alt: 'Download SaifeAI on the App Store',
   },
   {
-    href: 'https://play.google.com/store/apps/details?id=com.girlified.girlified',
+    // href: 'https://play.google.com/store/apps/details?id=com.girlified.girlified',
+    href: '#',
     icon: '/icons/icon_playstore.png',
     label: 'Get it on',
     store: 'Google Play',
@@ -293,6 +295,15 @@ export function Footer() {
                     style={{ textDecoration: 'none', transition: 'color 0.2s' }}
                   >
                     Smart Pad
+                  </Anchor>
+                  <Anchor
+                    component={Link}
+                    href="/apps"
+                    size="sm"
+                    c="gray.3"
+                    style={{ textDecoration: 'none', transition: 'color 0.2s' }}
+                  >
+                    Apps
                   </Anchor>
                   <Anchor
                     component={Link}
