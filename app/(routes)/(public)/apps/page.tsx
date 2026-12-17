@@ -392,7 +392,7 @@ function HowItWorks() {
   );
 
   return (
-    <Stack gap={{ base: 36, sm: 100 }}>
+    <Stack gap="clamp(36px, 8vw, 100px)">
       <Stack gap="md" maw={620}>
         <Text size="sm" fw={700} tt="uppercase" style={{ letterSpacing: '0.12em', color: ACCENT }}>
           How it works
