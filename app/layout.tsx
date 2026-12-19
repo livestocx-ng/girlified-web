@@ -1,18 +1,19 @@
+
+import './global.css';
 import React from 'react';
 import Script from 'next/script';
-import { Fraunces, Figtree } from 'next/font/google';
-
 import '@mantine/core/styles.css';
 import '@mantine/dates/styles.css';
 import '@mantine/dropzone/styles.css';
 import '@mantine/carousel/styles.css';
+import { theme } from '@/core/themes';
 import '@mantine/nprogress/styles.css';
 import '@mantine/notifications/styles.css';
-import './global.css';
-import { theme } from '@/core/themes';
-
-import { ColorSchemeScript, mantineHtmlProps, MantineProvider } from '@mantine/core';
+import { Analytics } from "@vercel/analytics/next";
+import { Fraunces, Figtree } from 'next/font/google';
 import { ClientLayout } from '@/core/components/layout/clientLayout';
+import { ColorSchemeScript, mantineHtmlProps, MantineProvider } from '@mantine/core';
+
 
 const fraunces = Fraunces({
   subsets: ['latin'],
@@ -50,6 +51,7 @@ export default function RootLayout({ children }: { children: any }) {
         <MantineProvider theme={theme}>
           <ClientLayout>{children}</ClientLayout>
         </MantineProvider>
+        <Analytics />
       </body>
     </html>
   );
