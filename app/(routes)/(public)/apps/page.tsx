@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { motion } from 'framer-motion';
 import { Badge, Box, Container, Grid, Group, Stack, Text, Title } from '@mantine/core';
 import { IPhoneMockup } from '@/core/components/apps/iphone_mockup';
+import Link from 'next/link';
 
 const ACCENT = '#FF007F';
 const SURFACE = '#FBF6EE';
@@ -16,6 +17,7 @@ const STEP_INTERVAL_MS = 4000;
 const storeButtons = [
   {
     icon: '/icons/icon_appstore.png',
+    href: 'https://apps.apple.com/app/girlified/id6848576556',
     label: 'Download on the',
     store: 'App Store',
     alt: 'Download Girlified on the App Store',
@@ -187,39 +189,62 @@ function InsideTheApp() {
   );
 }
 
+const storeButtonStyle = {
+  display: 'inline-flex',
+  alignItems: 'center',
+  gap: 8,
+  padding: '10px 14px',
+  height: 50,
+  minWidth: 144,
+  borderRadius: 10,
+  border: '1px solid rgba(12, 9, 11, 0.1)',
+  backgroundColor: '#0C090B',
+  cursor: 'pointer',
+  textDecoration: 'none',
+} as const;
+
+function StoreButtonContent({ button }: { button: (typeof storeButtons)[number] }) {
+  return (
+    <>
+      <Image src={button.icon} alt="" width={30} height={30} style={{ objectFit: 'contain' }} />
+      <Stack gap={-20} style={{ lineHeight: 0, textAlign: 'left' }}>
+        <Text size="8px" c="gray.5" fw={500} style={{ letterSpacing: '0.1px' }}>
+          {button.label}
+        </Text>
+        <Text size="xs" c="white" fw={700} style={{ letterSpacing: '-0.1px' }}>
+          {button.store}
+        </Text>
+      </Stack>
+    </>
+  );
+}
+
 function StoreButtons() {
   return (
     <Group gap="sm" wrap="wrap">
-      {storeButtons.map((button) => (
-        <Box
-          key={button.store}
-          component="button"
-          type="button"
-          aria-label={button.alt}
-          style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: 8,
-            padding: '10px 14px',
-            height: 50,
-            minWidth: 144,
-            borderRadius: 10,
-            border: '1px solid rgba(12, 9, 11, 0.1)',
-            backgroundColor: '#0C090B',
-            cursor: 'default',
-          }}
-        >
-          <Image src={button.icon} alt="" width={30} height={30} style={{ objectFit: 'contain' }} />
-          <Stack gap={-10} style={{ lineHeight: 0, textAlign: 'left' }}>
-            <Text size="8px" c="gray.5" fw={500} style={{ letterSpacing: '0.1px' }}>
-              {button.label}
-            </Text>
-            <Text size="xs" c="white" fw={700} style={{ letterSpacing: '-0.1px' }}>
-              {button.store}
-            </Text>
-          </Stack>
-        </Box>
-      ))}
+      {storeButtons.map((button) =>
+        button.href ? (
+          <Link
+            key={button.store}
+            href={button.href}
+            target='_blank'
+            aria-label={button.alt}
+            style={storeButtonStyle}
+          >
+            <StoreButtonContent button={button} />
+          </Link>
+        ) : (
+          <Box
+            key={button.store}
+            component="button"
+            type="button"
+            aria-label={button.alt}
+            style={storeButtonStyle}
+          >
+            <StoreButtonContent button={button} />
+          </Box>
+        )
+      )}
     </Group>
   );
 }

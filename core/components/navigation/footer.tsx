@@ -12,12 +12,13 @@ import { Anchor, Box, Container, Grid, Group, Image, Stack, Text } from '@mantin
 
 const storeButtons = [
   {
-    href: '#',
-    // href: 'https://apps.apple.com/ng/app/saifeai/id6760655286',
+    href: 'https://apps.apple.com/app/girlified/id6848576556',
     icon: '/icons/icon_appstore.png',
     label: 'Download on the',
     store: 'App Store',
     alt: 'Download SaifeAI on the App Store',
+    // href: '#',
+    // SAIFEAI href: 'https://apps.apple.com/ng/app/saifeai/id6760655286',
   },
   {
     // href: 'https://play.google.com/store/apps/details?id=com.girlified.girlified',
